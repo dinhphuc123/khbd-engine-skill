@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$*.py
+.venv/
+venv/
+ENV/
+env/
+.vscode/
+.idea/
+
+# temporary and outputs
+scratch/
+outputs/*_178*.docx
+outputs/*.docx.tmp
